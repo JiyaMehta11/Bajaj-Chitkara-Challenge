@@ -21,7 +21,7 @@ function App() {
         .filter((line) => line !== "");
 
       const res = await axios.post(
-        "http://localhost:3000/bfhl",
+        "https://bajaj-chitkara-challenge-1.onrender.com/bfhl",
         {
           data: arr,
         }
